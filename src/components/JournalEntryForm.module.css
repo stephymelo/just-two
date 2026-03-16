@@ -1,0 +1,55 @@
+.form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 1rem;
+}
+
+.textarea {
+  flex: 1;
+  resize: none;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #fafafa;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.textarea:focus {
+  border-color: #6c5ce7;
+}
+
+.postBtn {
+  padding: 0.65rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: #6c5ce7;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.postBtn:disabled {
+  background: #ccc;
+  cursor: default;
+}
+
+@media (prefers-color-scheme: dark) {
+  .form {
+    border-color: #222;
+  }
+
+  .textarea {
+    background: #1a1a1a;
+    border-color: #333;
+    color: #eee;
+  }
+}

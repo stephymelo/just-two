@@ -1,0 +1,59 @@
+.container {
+  min-height: 100dvh;
+  padding: 2rem 1.25rem;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 1.5rem;
+}
+
+.preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f8f8f8;
+  border-radius: 1rem;
+}
+
+.pickers {
+  margin-bottom: 2rem;
+}
+
+.saveButton {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #6c5ce7;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.saveButton:active {
+  transform: scale(0.97);
+  background: #5a4bd1;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  color: #888;
+}
+
+@media (prefers-color-scheme: dark) {
+  .preview {
+    background: #1a1a1a;
+  }
+}

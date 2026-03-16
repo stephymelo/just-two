@@ -1,0 +1,10 @@
+.avatar {
+  position: relative;
+  margin: 0 auto;
+}
+
+.body,
+.head,
+.item {
+  position: absolute;
+}

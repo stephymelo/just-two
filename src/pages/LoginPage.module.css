@@ -1,0 +1,76 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #888;
+  margin: 0 0 2.5rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 360px;
+}
+
+.userButton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 1.25rem;
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.userButton:active {
+  transform: scale(0.96);
+}
+
+.userButton:hover {
+  border-color: #bbb;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.emoji {
+  font-size: 2.5rem;
+}
+
+.name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+}
+
+@media (prefers-color-scheme: dark) {
+  .userButton {
+    background: #1a1a1a;
+    border-color: #333;
+  }
+
+  .userButton:hover {
+    border-color: #555;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .name {
+    color: #eee;
+  }
+}

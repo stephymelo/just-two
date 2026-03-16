@@ -1,0 +1,22 @@
+.container {
+  min-height: 100dvh;
+  padding: 2rem 1.25rem 6rem;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.entries {
+  padding-top: 0.5rem;
+}
+
+.status {
+  text-align: center;
+  color: #bbb;
+  padding: 2rem 0;
+}
